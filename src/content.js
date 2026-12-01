@@ -269,7 +269,7 @@ const TEAM_VIDEOS = {
     "hoL5Sk9OC3Q",
     "BY88f928qoo",
   ], // Bangladesh
-  in: ["IJmcbZ7W9SU", "qZrStOPHolA", "JzmVqS-wpnI", "6UVbQqNFCYo"], // India
+  in: ["IJmcbZ7W9SU", "qZrStOPHolA", "ODkP4f8FJYs", "6UVbQqNFCYo"], // India
   lk: ["tuEmbguWxZc", "zMKvjbXtcAo", "r8ZYdYb49LQ"], // Sri Lanka
   id: ["bvQsSkj3g5Y", "rya2QrAnhCU"], // Indonesia
 };
